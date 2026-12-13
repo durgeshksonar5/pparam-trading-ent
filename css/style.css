@@ -6251,7 +6251,73 @@ header.main-header .header-sticky.active {
     font-weight: 600;
 }
 
+.kids-towel-section {
+    padding: 90px 0 30px;
+}
+
+.kids-towel-image {
+    border-radius: 30px;
+    overflow: hidden;
+    border: 1px solid var(--divider-color);
+    margin-bottom: 24px;
+}
+
+.kids-towel-image img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    display: block;
+}
+
+.kids-pill-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 12px 0 18px;
+}
+
+.kids-pill-list span {
+    display: inline-block;
+    padding: 6px 14px;
+    border-radius: 99px;
+    background: var(--secondary-color);
+    border: 1px solid var(--divider-color);
+    color: var(--primary-color);
+    font-size: 13.5px;
+    font-weight: 600;
+}
+
+.kids-types-grid {
+    list-style: none;
+    padding: 0;
+    margin: 12px 0 0;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px 20px;
+}
+
+.kids-types-grid li {
+    background: var(--secondary-color);
+    border: 1px solid var(--divider-color);
+    border-radius: 12px;
+    padding: 10px 14px;
+    font-size: 14.5px;
+    font-weight: 500;
+    color: var(--primary-color);
+}
+
+.kids-types-grid li strong {
+    color: var(--accent-color);
+    margin-right: 6px;
+}
+
 @media only screen and (max-width: 767px) {
+    .kids-towel-section {
+        padding: 50px 0 15px;
+    }
+    .kids-types-grid {
+        grid-template-columns: 1fr;
+    }
     .navbar-brand {
         gap: 6px;
     }
